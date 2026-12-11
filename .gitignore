@@ -1,0 +1,16 @@
+# Personal data & secrets - never commit
+data/
+.env
+.cache
+.spotify_cache
+*.p8
+.DS_Store
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
